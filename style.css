@@ -19,25 +19,31 @@ header {
     text-align:center;
     padding:20px;
 }
-.logo-section{
+p{
+    color:cyan ;
+    margin-top: 5px;
+}
+logo-section{
     display:flex;
     align-items:center;
 }
-.logo{
+logo{
     width:60px;
     margin:40px auto;
     height:60px;
     border-radius:50%;
+    object-fit:round;
 }
-.search-box{
+search-box{
     background:white;
     padding:25px;
     border-radius: 15px;
     text-align:center;
     box-shadow: 0 0 10px gray;
 }
-.search-box h2{
-    margin-bottom:20px;
+search-box h2{
+    margin-bottom:30px;
+    position:relative;
 }
 input{
     width:70%;
@@ -54,32 +60,33 @@ button{
     font-size: medium
 }
 button:hover{ 
-    background-color:brown;
+    background-color:rgb(15, 14, 14);
 }
 .card{
-    background:white:
-    margin: top 30px;
-    padding:25px;
-    box-radius: 10px;
-    box-shadow: 0 0 10px gray;
-}
-.saved-sections{
     background:white;
     margin: top 30px;
-    padding: 20px;
+    padding: 25px;
+    box-radius: 10px;
+}
+.saved-sections{
+    background-color:beige;
+    margin-top: 20px;
+    padding: 40px;
     border-radius:10px;
-    box-shadow:0 0 10px gray;
+    box-shadow:0 0 10px rgb(14, 13, 13);
+    position:relative;
 }
 .saved-section li{
     padding:10px;
-    border-bottom:1px solid lightgray;
+    border-bottom:1px solid rgb(90, 57, 57);
+    background-color:seashell;
+    color:darkslateblue
 
 }
 footer{
     text-align:center;
-    background:rgba(92,64,51,0.9)
-    color:white;
-    padding:20px;
+    background-color:rgba(161, 62, 17, 0.9)
+    padding: 20px;
     margin: top 40px;
 }
 @media(max-width:768px){
@@ -89,9 +96,5 @@ footer{
     input{
         width:100%;
         margin-bottom:10px;
-    }
-    header{
-        flex-direction:column;
-        gap:15px;
     }
 }

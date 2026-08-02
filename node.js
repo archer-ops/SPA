@@ -1,12 +1,12 @@
 const form = document.getElementById("searchForm");
 
-const input = document.getElementById("wordInput")
+const input = document.getElementById("wordInput");
 
-const result = document.getElementById("result")
+const result = document.getElementById("result");
 
 const savedWords = document.getElementById("savedWords");
 
-const theme = document.getElementById("theme")
+const theme = document.getElementById("theme");
  
 let words = JSON.parse(localStorage.getItem("words")) || [];
 
@@ -56,16 +56,6 @@ synonyms=["No synonyms available"];
 result.innerHTML=`
 
 <h2>${info.word}</h2>
-
-<p><strong>Phonetic:</strong> ${info.phonetic || "Not available"}</p>
-
-<p><strong>Part of Speech:</strong> ${meaning.partOfSpeech}</p>
-
-<p><strong>Definition:</strong> ${definition.definition}</p>
-
-<p><strong>Example:</strong> ${definition.example || "No example available"}</p>
-
-<p><strong>Synonyms:</strong> ${synonyms.slice(0,5).join(", ")}</p>
 
 <p>
 
