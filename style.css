@@ -6,7 +6,7 @@ box-sizing:border-box ;
 
 body {
     font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-image:("download(1).jpg")
+    background-image: linear-gradient(rgba(0,0,0,0.1)),url(download\ \(1\).jpg);
     background-size :cover;
     background-position:center;
     color:#333;
@@ -16,7 +16,7 @@ header {
     color:white;
     display:flex;
     justify-content: space-between;
-    align-items:center;
+    text-align:center;
     padding:20px;
 }
 .logo-section{
@@ -26,6 +26,8 @@ header {
 .logo{
     width:60px;
     margin:40px auto;
+    height:60px;
+    border-radius:50%;
 }
 .search-box{
     background:white;
@@ -43,16 +45,16 @@ input{
     border: radius 5px;
 }
 button{
-    padding: 12px 20px;
-    border: none;
+    padding: 10px;
+    border-radius: 5px;
     border-radius:5px;
-    background:#8B5A2B;
-    color:white;
+    background:#1573a2;
+    color:#000;
     cursor:pointer;
+    font-size: medium
 }
 button:hover{ 
-    background:grey;
- color:black:
+    background-color:brown;
 }
 .card{
     background:white:
