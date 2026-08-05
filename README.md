@@ -71,7 +71,7 @@ In the future, I would like to add:
 
 **Yvonne Andanje**
 
-Software developer Student
+Software engineer Student
 
 ## License
 
