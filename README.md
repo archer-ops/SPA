@@ -64,8 +64,7 @@ In the future, I would like to add:
 * A Clear History button.
 * Scientific calculator functions such as square root and percentages.
 * Keyboard support.
-* Dark mode.
-* Saving calculation history using Local Storage.
+* Dark mode. 
 
 ## Author
 
