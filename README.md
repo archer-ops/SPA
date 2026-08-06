@@ -1,77 +1,115 @@
-# Simple Calculator
+# Dictionary Word Finder
 
 ## Project Title
 
-Simple Calculator Application
+Dictionary Word Finder
 
 ## Description
 
-This project is a simple calculator application developed using HTML, CSS, and JavaScript. It allows users to perform basic arithmetic operations, including addition, subtraction, multiplication, and division. The calculator also keeps a history of all calculations performed during the session.
+The Dictionary Word Finder is a web application developed using HTML, CSS, and JavaScript. It allows users to search for English words and view their meanings, pronunciation, part of speech, example sentences, synonyms, and source information. The application uses the Free Dictionary API to retrieve word information without reloading the page.
+
+## Objectives
+
+The main objective of this project was to build a Single Page Application (SPA) that demonstrates how JavaScript can interact with an external API to display information dynamically.
 
 ## Features
 
-* Add two numbers
-* Subtract two numbers
-* Multiply two numbers
-* Divide two numbers
-* Display the answer immediately
-* Responsive design for desktop and mobile devices
+* Search for any English word.
+* Display the pronunciation of the word.
+* Show the part of speech.
+* Display the word definition.
+* Show an example sentence if available.
+* Display synonyms.
+* Provide a link to the source of the definition.
+* Save favourite words.
+* Delete saved words.
+* Switch between Light Mode and Dark Mode.
+* Display an error message if the word is not found.
 
 ## Technologies Used
 
 * HTML5
 * CSS3
 * JavaScript
+* Free Dictionary API
+* Local Storage
 
 ## Project Structure
-Calculator-App/
+
+```text
+Dictionary-App/
 │── index.html
 │── style.css
 │── script.js
 │── README.md
+│── images/
+│     ├── background.jpg
+│     └── logo.png
+```
 
 ## How to Run the Project
 
 1. Download or clone the project from GitHub.
 2. Open the project folder in Visual Studio Code.
-3. Enter two numbers.
-4. Click one of the operation buttons (Add, Subtract, Multiply, or Divide).
-5. View the answer and the calculation history displayed on the page.
+3. Make sure all files are in the correct folders.
+4. Open the `index.html` file in your web browser.
+5. Type an English word into the search box.
+6. Click the **Search** button to view the results.
 
-## How the Calculator Works
+## How the Application Works
 
-* The user enters two numbers.
-* JavaScript reads the values from the input fields.
-* When an operation button is clicked, the corresponding function is called.
-* The result is displayed on the page.
-* The calculation is saved in an array.
-* The history section updates automatically to show all previous calculations.
+1. The user enters a word into the search box.
+2. JavaScript sends a request to the Free Dictionary API.
+3. The API returns information about the word.
+4. The application displays the pronunciation, definition, part of speech, example, synonyms, and source link.
+5. Users can save words they want to remember.
+6. Saved words are stored using Local Storage so they remain available after refreshing the page.
+7. Users can switch between Light Mode and Dark Mode for a better reading experience.
 
 ## Challenges Faced
 
-During the development of this project, I learned how to:
+While developing this project, I learned how to:
 
-* Use JavaScript functions to perform calculations.
-* Manipulate HTML elements using the DOM.
-* Store data in an array.
-* Display dynamic content on a webpage.
-* Handle errors such as division by zero.
+* Use the Fetch API to retrieve data from an external source.
+* Work with JSON data.
+* Manipulate HTML elements using JavaScript.
+* Handle errors when a word cannot be found.
+* Store and retrieve data using Local Storage.
+* Create a responsive webpage using CSS.
 
 ## Future Improvements
 
 In the future, I would like to add:
 
-* A Clear History button.
-* Scientific calculator functions such as square root and percentages.
-* Keyboard support.
-* Dark mode. 
+* Pronunciation audio.
+* Search history.
+* Recently searched words.
+* Multiple language support.
+* More theme colours.
+* A button to clear all saved words.
+
+## Testing
+
+The application was tested by:
+
+* Searching for valid English words.
+* Searching for invalid words.
+* Saving favourite words.
+* Deleting saved words.
+* Switching between Light Mode and Dark Mode.
+* Viewing the website on different screen sizes.
 
 ## Author
 
 **Yvonne Andanje**
 
-Software engineer Student
+Software Engineering Student
+
+## Acknowledgements
+
+This project uses the **Free Dictionary API** to retrieve English word definitions and related information.
 
 ## License
 
 This project was created for educational purposes as part of a Software Engineering assignment.
+
