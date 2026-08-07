@@ -45,7 +45,7 @@ const meaning = info.meanings[0];
 
 const definition = meaning.definitions[0];
 
-let synonyms = meaning.synonyms;
+let synonyms = meaning.synonyms || [];
 
 if(synonyms.length===0){
 
@@ -55,25 +55,20 @@ synonyms=["No synonyms available"];
 
 result.innerHTML=`
 
-<h2>${info.word}</h2>
+result.innerHTML = `
+    <h2>${info.word}</h2>
+    <p><strong>Part of Speech:</strong> ${meaning.partOfSpeech}</p>
+    <p><strong>Definition:</strong> ${definition.definition}</p>
+    <p><strong>Synonyms:</strong> ${synonyms.join(", ")}</p>
 
-<p>
+    <button onclick="window.open('${info.sourceUrls[0]}','_blank')">
+        Read More
+    </button>
 
-<a href="${info.sourceUrls[0]}" target="_blank">
-
-Read More
-
-</a>
-
-</p>
-
-<button onclick="saveWord('${info.word}')">
-
-Save Word
-
-</button>
-
-`;
+    <button onclick="saveWord('${info.word}')">
+        Save Word
+    </button>
+;
 
 }catch(error){
 
@@ -131,7 +126,7 @@ Delete
 
 function deleteWord(index){
 
-words.slice(index,1);
+words.splice(index, 1);
 
 localStorage.setItem("words",JSON.stringify(words));
 
